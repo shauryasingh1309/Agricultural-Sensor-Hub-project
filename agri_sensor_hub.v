@@ -9,7 +9,7 @@ module agri_sensor_hub (
     output        alarm
 );
 
-    // Default threshold values
+
     wire [11:0] soil_threshold = 12'd1500;
     wire [11:0] temp_threshold = 12'd3000;
     wire [11:0] humidity_threshold = 12'd400;
